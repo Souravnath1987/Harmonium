@@ -1,0 +1,6 @@
+{
+  "name": "Swar Harmonium",
+  "description": "Minimalist landscape Indian Harmonium with authentic reed synthesis, Prakritik Swara nature tones, and precision Tala and Laya accompaniment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
